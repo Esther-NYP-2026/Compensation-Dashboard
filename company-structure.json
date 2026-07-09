@@ -1,0 +1,499 @@
+{
+  "lastUpdated": "2026-07-09 09:00:00",
+  "updatedBy": "Compensation Specialist",
+  "source": "Mercer / Willis Towers Watson shipping & logistics salary survey (Singapore, Hong Kong, Japan, China, India), 2026",
+  "version": "1",
+  "checksum": "22ae5cb003ee",
+  "benchmarks": [
+    {
+      "department": "Commercial & Sales",
+      "jobLevel": "Associate",
+      "marketMin": 35400,
+      "marketMid": 43200,
+      "marketMax": 51000
+    },
+    {
+      "department": "Commercial & Sales",
+      "jobLevel": "Director",
+      "marketMin": 87400,
+      "marketMid": 127600,
+      "marketMax": 167800
+    },
+    {
+      "department": "Commercial & Sales",
+      "jobLevel": "Executive",
+      "marketMin": 45900,
+      "marketMid": 57200,
+      "marketMax": 68500
+    },
+    {
+      "department": "Commercial & Sales",
+      "jobLevel": "Head / VP",
+      "marketMin": 147800,
+      "marketMid": 230900,
+      "marketMax": 314000
+    },
+    {
+      "department": "Commercial & Sales",
+      "jobLevel": "Manager",
+      "marketMin": 75100,
+      "marketMid": 100400,
+      "marketMax": 125700
+    },
+    {
+      "department": "Commercial & Sales",
+      "jobLevel": "Senior Executive",
+      "marketMin": 55700,
+      "marketMid": 71900,
+      "marketMax": 88100
+    },
+    {
+      "department": "Commercial & Sales",
+      "jobLevel": "Senior Manager",
+      "marketMin": 101000,
+      "marketMid": 141800,
+      "marketMax": 182600
+    },
+    {
+      "department": "Customer Service",
+      "jobLevel": "Associate",
+      "marketMin": 27600,
+      "marketMid": 33600,
+      "marketMax": 39600
+    },
+    {
+      "department": "Customer Service",
+      "jobLevel": "Director",
+      "marketMin": 105100,
+      "marketMid": 153400,
+      "marketMax": 201700
+    },
+    {
+      "department": "Customer Service",
+      "jobLevel": "Executive",
+      "marketMin": 34400,
+      "marketMid": 42900,
+      "marketMax": 51400
+    },
+    {
+      "department": "Customer Service",
+      "jobLevel": "Head / VP",
+      "marketMin": 143000,
+      "marketMid": 223400,
+      "marketMax": 303800
+    },
+    {
+      "department": "Customer Service",
+      "jobLevel": "Manager",
+      "marketMin": 60500,
+      "marketMid": 80900,
+      "marketMax": 101300
+    },
+    {
+      "department": "Customer Service",
+      "jobLevel": "Senior Executive",
+      "marketMin": 36900,
+      "marketMid": 47600,
+      "marketMax": 58300
+    },
+    {
+      "department": "Customer Service",
+      "jobLevel": "Senior Manager",
+      "marketMin": 59500,
+      "marketMid": 83600,
+      "marketMax": 107700
+    },
+    {
+      "department": "Engineering & Maintenance",
+      "jobLevel": "Associate",
+      "marketMin": 28500,
+      "marketMid": 34700,
+      "marketMax": 40900
+    },
+    {
+      "department": "Engineering & Maintenance",
+      "jobLevel": "Director",
+      "marketMin": 48800,
+      "marketMid": 71300,
+      "marketMax": 93800
+    },
+    {
+      "department": "Engineering & Maintenance",
+      "jobLevel": "Executive",
+      "marketMin": 36400,
+      "marketMid": 45400,
+      "marketMax": 54400
+    },
+    {
+      "department": "Engineering & Maintenance",
+      "jobLevel": "Head / VP",
+      "marketMin": 139600,
+      "marketMid": 218100,
+      "marketMax": 296600
+    },
+    {
+      "department": "Engineering & Maintenance",
+      "jobLevel": "Manager",
+      "marketMin": 49400,
+      "marketMid": 66100,
+      "marketMax": 82800
+    },
+    {
+      "department": "Engineering & Maintenance",
+      "jobLevel": "Senior Executive",
+      "marketMin": 45700,
+      "marketMid": 59000,
+      "marketMax": 72300
+    },
+    {
+      "department": "Engineering & Maintenance",
+      "jobLevel": "Senior Manager",
+      "marketMin": 62100,
+      "marketMid": 87200,
+      "marketMax": 112300
+    },
+    {
+      "department": "Executive Office",
+      "jobLevel": "C-Suite",
+      "marketMin": 278900,
+      "marketMid": 468800,
+      "marketMax": 658700
+    },
+    {
+      "department": "Finance",
+      "jobLevel": "Associate",
+      "marketMin": 36700,
+      "marketMid": 44800,
+      "marketMax": 52900
+    },
+    {
+      "department": "Finance",
+      "jobLevel": "C-Suite",
+      "marketMin": 243300,
+      "marketMid": 408900,
+      "marketMax": 574500
+    },
+    {
+      "department": "Finance",
+      "jobLevel": "Director",
+      "marketMin": 139400,
+      "marketMid": 203500,
+      "marketMax": 267600
+    },
+    {
+      "department": "Finance",
+      "jobLevel": "Executive",
+      "marketMin": 47600,
+      "marketMid": 59400,
+      "marketMax": 71200
+    },
+    {
+      "department": "Finance",
+      "jobLevel": "Head / VP",
+      "marketMin": 153600,
+      "marketMid": 240000,
+      "marketMax": 326400
+    },
+    {
+      "department": "Finance",
+      "jobLevel": "Manager",
+      "marketMin": 81600,
+      "marketMid": 109100,
+      "marketMax": 136600
+    },
+    {
+      "department": "Finance",
+      "jobLevel": "Senior Executive",
+      "marketMin": 60400,
+      "marketMid": 78000,
+      "marketMax": 95600
+    },
+    {
+      "department": "Finance",
+      "jobLevel": "Senior Manager",
+      "marketMin": 104900,
+      "marketMid": 147300,
+      "marketMax": 189700
+    },
+    {
+      "department": "Human Resources",
+      "jobLevel": "Associate",
+      "marketMin": 31300,
+      "marketMid": 38200,
+      "marketMax": 45100
+    },
+    {
+      "department": "Human Resources",
+      "jobLevel": "C-Suite",
+      "marketMin": 216400,
+      "marketMid": 363700,
+      "marketMax": 511000
+    },
+    {
+      "department": "Human Resources",
+      "jobLevel": "Director",
+      "marketMin": 100100,
+      "marketMid": 146200,
+      "marketMax": 192300
+    },
+    {
+      "department": "Human Resources",
+      "jobLevel": "Executive",
+      "marketMin": 40200,
+      "marketMid": 50100,
+      "marketMax": 60000
+    },
+    {
+      "department": "Human Resources",
+      "jobLevel": "Head / VP",
+      "marketMin": 159300,
+      "marketMid": 248900,
+      "marketMax": 338500
+    },
+    {
+      "department": "Human Resources",
+      "jobLevel": "Manager",
+      "marketMin": 68700,
+      "marketMid": 91800,
+      "marketMax": 114900
+    },
+    {
+      "department": "Human Resources",
+      "jobLevel": "Senior Executive",
+      "marketMin": 50500,
+      "marketMid": 65200,
+      "marketMax": 79900
+    },
+    {
+      "department": "Human Resources",
+      "jobLevel": "Senior Manager",
+      "marketMin": 87200,
+      "marketMid": 122500,
+      "marketMax": 157800
+    },
+    {
+      "department": "Information Technology",
+      "jobLevel": "Associate",
+      "marketMin": 38800,
+      "marketMid": 47300,
+      "marketMax": 55800
+    },
+    {
+      "department": "Information Technology",
+      "jobLevel": "Director",
+      "marketMin": 152500,
+      "marketMid": 222600,
+      "marketMax": 292700
+    },
+    {
+      "department": "Information Technology",
+      "jobLevel": "Executive",
+      "marketMin": 51400,
+      "marketMid": 64100,
+      "marketMax": 76800
+    },
+    {
+      "department": "Information Technology",
+      "jobLevel": "Head / VP",
+      "marketMin": 211400,
+      "marketMid": 330300,
+      "marketMax": 449200
+    },
+    {
+      "department": "Information Technology",
+      "jobLevel": "Manager",
+      "marketMin": 84200,
+      "marketMid": 112500,
+      "marketMax": 140800
+    },
+    {
+      "department": "Information Technology",
+      "jobLevel": "Senior Executive",
+      "marketMin": 64600,
+      "marketMid": 83300,
+      "marketMax": 102000
+    },
+    {
+      "department": "Information Technology",
+      "jobLevel": "Senior Manager",
+      "marketMin": 113000,
+      "marketMid": 158700,
+      "marketMax": 204400
+    },
+    {
+      "department": "Legal & Compliance",
+      "jobLevel": "Associate",
+      "marketMin": 38000,
+      "marketMid": 46400,
+      "marketMax": 54800
+    },
+    {
+      "department": "Legal & Compliance",
+      "jobLevel": "Executive",
+      "marketMin": 49200,
+      "marketMid": 61400,
+      "marketMax": 73600
+    },
+    {
+      "department": "Legal & Compliance",
+      "jobLevel": "Manager",
+      "marketMin": 82500,
+      "marketMid": 110300,
+      "marketMax": 138100
+    },
+    {
+      "department": "Legal & Compliance",
+      "jobLevel": "Senior Executive",
+      "marketMin": 62100,
+      "marketMid": 80100,
+      "marketMax": 98100
+    },
+    {
+      "department": "Legal & Compliance",
+      "jobLevel": "Senior Manager",
+      "marketMin": 113000,
+      "marketMid": 158700,
+      "marketMax": 204400
+    },
+    {
+      "department": "Marketing & Communications",
+      "jobLevel": "Associate",
+      "marketMin": 32200,
+      "marketMid": 39300,
+      "marketMax": 46400
+    },
+    {
+      "department": "Marketing & Communications",
+      "jobLevel": "Executive",
+      "marketMin": 41600,
+      "marketMid": 51900,
+      "marketMax": 62200
+    },
+    {
+      "department": "Marketing & Communications",
+      "jobLevel": "Manager",
+      "marketMin": 69600,
+      "marketMid": 93100,
+      "marketMax": 116600
+    },
+    {
+      "department": "Marketing & Communications",
+      "jobLevel": "Senior Executive",
+      "marketMin": 54600,
+      "marketMid": 70500,
+      "marketMax": 86400
+    },
+    {
+      "department": "Marketing & Communications",
+      "jobLevel": "Senior Manager",
+      "marketMin": 91100,
+      "marketMid": 128000,
+      "marketMax": 164900
+    },
+    {
+      "department": "Operations",
+      "jobLevel": "Associate",
+      "marketMin": 26700,
+      "marketMid": 32600,
+      "marketMax": 38500
+    },
+    {
+      "department": "Operations",
+      "jobLevel": "C-Suite",
+      "marketMin": 129700,
+      "marketMid": 218000,
+      "marketMax": 306300
+    },
+    {
+      "department": "Operations",
+      "jobLevel": "Director",
+      "marketMin": 102100,
+      "marketMid": 149000,
+      "marketMax": 195900
+    },
+    {
+      "department": "Operations",
+      "jobLevel": "Executive",
+      "marketMin": 32700,
+      "marketMid": 40800,
+      "marketMax": 48900
+    },
+    {
+      "department": "Operations",
+      "jobLevel": "Head / VP",
+      "marketMin": 164400,
+      "marketMid": 256800,
+      "marketMax": 349200
+    },
+    {
+      "department": "Operations",
+      "jobLevel": "Manager",
+      "marketMin": 56200,
+      "marketMid": 75100,
+      "marketMax": 94000
+    },
+    {
+      "department": "Operations",
+      "jobLevel": "Senior Executive",
+      "marketMin": 41200,
+      "marketMid": 53200,
+      "marketMax": 65200
+    },
+    {
+      "department": "Operations",
+      "jobLevel": "Senior Manager",
+      "marketMin": 89100,
+      "marketMid": 125200,
+      "marketMax": 161300
+    },
+    {
+      "department": "Supply Chain & Procurement",
+      "jobLevel": "Associate",
+      "marketMin": 31800,
+      "marketMid": 38800,
+      "marketMax": 45800
+    },
+    {
+      "department": "Supply Chain & Procurement",
+      "jobLevel": "Director",
+      "marketMin": 127900,
+      "marketMid": 186700,
+      "marketMax": 245500
+    },
+    {
+      "department": "Supply Chain & Procurement",
+      "jobLevel": "Executive",
+      "marketMin": 34300,
+      "marketMid": 42800,
+      "marketMax": 51300
+    },
+    {
+      "department": "Supply Chain & Procurement",
+      "jobLevel": "Head / VP",
+      "marketMin": 56600,
+      "marketMid": 88500,
+      "marketMax": 120400
+    },
+    {
+      "department": "Supply Chain & Procurement",
+      "jobLevel": "Manager",
+      "marketMin": 70100,
+      "marketMid": 93700,
+      "marketMax": 117300
+    },
+    {
+      "department": "Supply Chain & Procurement",
+      "jobLevel": "Senior Executive",
+      "marketMin": 43400,
+      "marketMid": 56000,
+      "marketMax": 68600
+    },
+    {
+      "department": "Supply Chain & Procurement",
+      "jobLevel": "Senior Manager",
+      "marketMin": 91600,
+      "marketMid": 128600,
+      "marketMax": 165600
+    }
+  ]
+}

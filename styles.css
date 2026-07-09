@@ -1,0 +1,25 @@
+name: Rebuild market-data.json
+
+on:
+  push:
+    paths:
+      - 'data/market-data.xlsx'
+  workflow_dispatch: {}
+
+jobs:
+  convert:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install openpyxl
+      - run: python3 scripts/convert-market-data.py
+      - name: Commit updated market-data.json
+        run: |
+          git config user.name "market-data-bot"
+          git config user.email "actions@github.com"
+          git add data/market-data.json
+          git diff --cached --quiet || git commit -m "Auto-regenerate market-data.json"
+          git push

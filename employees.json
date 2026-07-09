@@ -1,0 +1,46 @@
+{
+  "lastUpdated": "2026-07-09T09:00:00+08:00",
+  "checksum": "3aee9f9eff7f",
+  "articles": [
+    {
+      "title": "Singapore employers accelerate AI use in HR, survey finds",
+      "source": "HRM Asia",
+      "topic": "AI adoption in HR and workforce management",
+      "date": "2026-07-06",
+      "summary": "A regional HR survey reports that a growing share of Singapore-based employers are piloting AI tools for recruitment screening, compensation benchmarking and attrition prediction, with logistics and shipping firms cited as early adopters looking to offset shrinking HR headcount.",
+      "url": "https://example.com/hrm-asia/ai-hr-adoption-2026"
+    },
+    {
+      "title": "Container shipping lines trim shore-side headcount amid rate slump",
+      "source": "Lloyd's List",
+      "topic": "Container shipping industry restructuring and layoffs",
+      "date": "2026-07-05",
+      "summary": "Several Asia-based carriers have announced shore-side workforce reductions as freight rates soften from last year's peak, with restructuring focused on back-office and administrative roles rather than vessel operations.",
+      "url": "https://example.com/lloyds-list/carrier-headcount-2026"
+    },
+    {
+      "title": "MOM issues updated guidance on flexible work arrangements",
+      "source": "Ministry of Manpower Singapore",
+      "topic": "Singapore employment and compensation regulations",
+      "date": "2026-07-03",
+      "summary": "Singapore's Ministry of Manpower has published updated guidance clarifying employer obligations for handling formal flexible work requests, part of a wider push to standardise HR practices across sectors including maritime and logistics.",
+      "url": "https://example.com/mom/flexible-work-guidance-2026"
+    },
+    {
+      "title": "Shipping sector salary growth cools to lowest pace in three years",
+      "source": "Journal of Commerce",
+      "topic": "Shipping and maritime industry compensation trends",
+      "date": "2026-06-30",
+      "summary": "A new compensation survey shows salary growth across shipping and freight-forwarding roles in Asia has slowed, with the gap between IT and engineering pay and other back-office functions continuing to widen as firms compete for digital talent.",
+      "url": "https://example.com/joc/shipping-salary-growth-2026"
+    },
+    {
+      "title": "Logistics firms turn to AI copilots for compensation benchmarking",
+      "source": "Reuters",
+      "topic": "HR technology for multinational shipping and logistics companies",
+      "date": "2026-06-27",
+      "summary": "Multinational logistics companies are increasingly using AI-assisted tools to benchmark pay across regional offices in real time, a shift compensation teams say helps address inconsistent pay positioning between headquarters and satellite offices.",
+      "url": "https://example.com/reuters/logistics-ai-copilots-2026"
+    }
+  ]
+}
